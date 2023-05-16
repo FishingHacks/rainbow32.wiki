@@ -1524,7 +1524,7 @@ const _newani = new animationbuilder<imagemask>()
     .build();
 ```
 
-# vector functions
+# vector functions (vec2/vec2i/vec3/vec3i/vec4/vec4i)
 
 typedef:
 ```typescript
