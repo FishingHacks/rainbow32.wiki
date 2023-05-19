@@ -829,6 +829,10 @@ export const textutils = {
 };
 ```
 
+for writetext, calculatewidth and calculatebounds:
+
+for reference for special escape codes, please visit [text escape codes](https://github.com/rainbow32-console/rainbow32/wiki/text-escape-codes)
+
 examples:
 
 ```typescript
@@ -1179,6 +1183,8 @@ example:
 ```typescript
 print('H'.repeat(lives), 26, 0, 60, 0); // prints a heart character (H appears as a heart) for each live with the color 26, background 0 at (60,0)
 ```
+
+for reference for special escape codes, please visit [text escape codes](https://github.com/rainbow32-console/rainbow32/wiki/text-escape-codes)
 
 # log/logerr/logwarn/loginfo
 
