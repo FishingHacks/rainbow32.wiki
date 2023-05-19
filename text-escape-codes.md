@@ -18,23 +18,23 @@ This changes the color of the text. The number defines the color. If the color i
 
 This changes the background of the text. The number defines the color. If the color is invalid, nothing happens.
 
-### v (Vertical Move)
+### `v` (Vertical Move)
 
 This moves vertical in pixels. The number determines the amount of pixels. Can be negative.
 
-### h (Horizontal Move)
+### `h` (Horizontal Move)
 
 This moves horizontal in pixels. The number determines the amount of pixels. Can be negative.
 
-### y (Set y)
+### `y` (Set y)
 
 This sets the y coordinate in pixels
 
-### x (Set x)
+### `x` (Set x)
 
 This sets the x coordinate in pixels
 
-### s (Skip Characters)
+### `s` (Skip Characters)
 
 This skips the number amount of characters.
 
