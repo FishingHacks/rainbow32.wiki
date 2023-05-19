@@ -38,7 +38,7 @@ This sets the x coordinate in pixels
 
 This skips the number amount of characters.
 
-### Examples:
+### Examples
 
 - `\fc15;`: Sets the color to 15 (green)
 - `\fb26;`: Sets the background to 26 (red)
